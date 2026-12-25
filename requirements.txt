@@ -18,3 +18,5 @@ python-dotenv
 
 numpy
 scikit-learn
+
+streamlit
